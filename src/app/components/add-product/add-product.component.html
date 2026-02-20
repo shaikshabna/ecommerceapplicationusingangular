@@ -1,0 +1,40 @@
+<div class="product-form">
+  <h2>Add Product</h2>
+
+  <div class="form-group">
+    <label>Name</label>
+    <input
+      type="text"
+      placeholder="Enter product name"
+      [(ngModel)]="product.name"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Price</label>
+    <input
+      type="number"
+      placeholder="Enter price"
+      [(ngModel)]="product.price"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Category</label>
+    <input
+      type="text"
+      placeholder="Enter category"
+      [(ngModel)]="product.category"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Description</label>
+    <textarea
+      placeholder="Enter description"
+      [(ngModel)]="product.description"
+    ></textarea>
+  </div>
+
+  <button (click)="save()">Save Product</button>
+</div>

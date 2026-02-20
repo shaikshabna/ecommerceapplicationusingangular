@@ -1,0 +1,30 @@
+<h2>Product List</h2>
+
+<button (click)="goToAdd()">Add Product</button>
+
+<table border="1" width="100%" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Category</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td>{{ product.id }}</td>
+      <td>{{ product.name }}</td>
+      <td>{{ product.price }}</td>
+      <td>{{ product.category }}</td>
+      <td>{{ product.description }}</td>
+    </tr>
+
+    <!-- optional empty message -->
+    <tr *ngIf="products.length === 0">
+      <td colspan="5" align="center">No products found</td>
+    </tr>
+  </tbody>
+</table>
